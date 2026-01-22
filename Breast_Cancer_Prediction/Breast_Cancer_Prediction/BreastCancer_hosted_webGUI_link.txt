@@ -1,0 +1,6 @@
+Name: Mba Emmanuel
+Matric Number: 22CG031885
+Machine Learning Algorithm Used: Random Forest Classifier
+Model persistence method used: Joblib
+Live URL of the hosted application: https://breast-cancer-prediction-j3u6.onrender.com
+GitHub repository link: https://github.com/MBA329/breast-cancer-prediction.git
